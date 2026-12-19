@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://vastspace.gicp.fun/sitemap.xml
+Sitemap: https://ryan603997.github.io/vastspace-site/sitemap.xml
